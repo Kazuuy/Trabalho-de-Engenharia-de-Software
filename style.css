@@ -1,0 +1,96 @@
+body{
+    background-color: black;
+    min-height:100vh;
+    margin:0;
+    font-family:Poppins;
+}
+
+
+header h1{
+    font-size:55px;
+    font-weight:600;
+    color:rgb(0, 195, 255);
+    text-align:center;  
+    margin-bottom:20px;
+}
+
+
+header{
+    height:40vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+section{
+    padding:60px 20px;
+}
+
+.scrum-section{
+    border-top:1px solid rgba(255,255,255,0.2);
+}
+
+
+.imagem{
+    display:block;
+    margin:auto;
+    width:65%;
+    height:auto;
+    border:3px solid white;
+    margin-top:-80px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.imagem:hover{
+    transform:scale(1.02);
+}
+
+.scrumimg{
+    display:block;
+    margin:auto;
+    width:65%;
+    height:auto;
+    border:3px solid white;
+    margin-top:30px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.scrumimg:hover{
+    transform:scale(1.02);
+}
+
+
+.texto, .texto2{
+
+    max-width:800px;
+
+    margin:25px auto;
+
+    text-align:justify;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:rgba(255,255,255,0.9);
+
+}
+
+.scrum{
+    color:rgb(0, 195, 255);
+    font-size:40px;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+footer{
+
+    color:rgb(0, 0, 0);
+    padding:20px;
+    text-align:center;
+    background:rgb(255, 255, 255);
+    margin-top:60px;
+}
